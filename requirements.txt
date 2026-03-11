@@ -1,0 +1,15 @@
+# RAG AutoResearch — Python Dependencies
+# Install with: pip install -r requirements.txt
+#
+# GPU (CUDA) notes:
+#   faiss-gpu requires CUDA toolkit installed
+#   sentence-transformers will auto-detect GPU via PyTorch
+#   If faiss-gpu fails, fall back to: pip install faiss-cpu
+
+torch>=2.1.0
+sentence-transformers>=2.7.0
+faiss-gpu>=1.7.4          # Use faiss-cpu if no CUDA
+langchain>=0.1.0
+langchain-text-splitters>=0.0.1
+rank-bm25>=0.2.2
+numpy>=1.24.0
